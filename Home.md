@@ -89,10 +89,9 @@ para citar algo/alguem usa-se >
 > Ser ou não ser,
 > eis a questão
 
+---
 
-
-
-
+[Voltar às parte das listas](#listas)
 
 [Google search]: https://google.com
 [1]: https://tutoria.ualg.pt
