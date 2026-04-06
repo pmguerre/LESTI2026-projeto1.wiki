@@ -19,5 +19,31 @@ Listas podem ser _bullet list_ ou listas ordenadas
 outro exemplo:
 
 7. item 7
-7. item 7
-7. item 7
+8. item 7
+9. item 7
+   1. ola
+10. item 8
+    1. sdf
+       - item
+
+### Listas não ordenadas (_bullet_)
+
+- item 1
+- item 2
+  - sub 1
+  - sub 2
+    - sub sub 1
+- item 3
+- item 4
+
+## Realces
+
+- _itálico_, escrevendo o texto entre dois _
+- **Negrito**, escrevendo o texto entre dois sinais **
+- **_Negrito itálico_**
+- por vezes aparece texto ~~riscado~~, isso é feito escrevendo entre dois sinais ~~
+- ``Fonte de espaçamento fixo`` entres dois sinais ``
+
+## Links
+
+
