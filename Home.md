@@ -46,4 +46,25 @@ outro exemplo:
 
 ## Links
 
+Links são criado usando parenteses retos imediatamente seguidos de parenteses curvos ``[]()``
 
+Vamos exemplificar com uma lista de alguns links:
+
+- [Universidade do Algarve](https://www.ualg.pt)
+- [Github](https://github.com)
+
+Outra forma de criar links:
+
+- [Google][Google search]
+- [Markdown Guide]
+- [Tutoria da Ualg][1]
+
+
+
+
+
+
+
+[Google search]: https://google.com
+[1]: https://tutoria.ualg.pt
+[Markdown Guide]: https://www.markdownguide.org
